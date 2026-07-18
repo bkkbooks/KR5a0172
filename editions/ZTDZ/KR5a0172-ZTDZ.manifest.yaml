@@ -25,7 +25,7 @@ assets:
   parts:
   - {seq: 0, filename: KR5a0172_000-ZTDZ.yaml, hash: 'sha256:845cd00e411cb2a783919ab2278115d7f9126da0464f56c0fdce451f6c79914a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5a0172_000-ZTDZ.markers.yaml, hash: 'sha256:d41ee2c9cdfc19cfdf73a9d74bee59676a39ccd73c58f7aaedfe949f83a54439'}
+  - {seq: 0, role: markers, filename: assets/KR5a0172_000-ZTDZ.markers.yaml, hash: 'sha256:6148eb00b238f3408aceaaf50ed35551ab408c1db48edce723b9162c8634efca'}
 table_of_contents:
 - ref:
     seq: 0
@@ -37,4 +37,4 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:c53b35689282ba440887ec2ca6fed9de9d857a53d60fac7a2449f4b95eb0bdd9
+hash: sha256:8117e86d700da7ca3c30471a0948963b83797f66577646563a7232be5bca69aa
